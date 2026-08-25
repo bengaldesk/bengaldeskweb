@@ -1,0 +1,63 @@
+$ next dev -p 3000 --turbopack
+▲ Next.js 16.3.2 (Turbopack)
+- Local:         http://localhost:3000
+- Network:       http://21.0.6.69:3000
+- Environments: .env.local, .env
+✓ Ready in 333ms
+✓ Running next.config.ts took 38ms
+Attention: Next.js now collects completely anonymous telemetry regarding usage.
+This information is used to shape Next.js' roadmap and prioritize features.
+You can learn more, including how to opt-out if you'd not like to participate in this anonymous program, by visiting the following URL:
+https://nextjs.org/telemetry
+
+
+  We detected TypeScript in your project and reconfigured your tsconfig.json file for you.
+  The following suggested values were added to your tsconfig.json. These values can be changed to fit your project's needs:
+
+  	- include was updated to add '.next/dev/types/**/*.ts'
+
+  The following mandatory changes were made to your tsconfig.json:
+
+  	- jsx was set to react-jsx (next.js uses the React automatic runtime)
+
+
+Error: Cannot apply unknown utility class `border-border`
+    [2m[at onInvalidCandidate (/home/z/my-project/node_modules/tailwindcss/dist/lib.js:18:1509)][0m
+    [2m[at ge (/home/z/my-project/node_modules/tailwindcss/dist/lib.js:13:29803)][0m
+    [2m[at /home/z/my-project/node_modules/tailwindcss/dist/lib.js:18:373][0m
+    [2m[at z (/home/z/my-project/node_modules/tailwindcss/dist/lib.js:3:1656)][0m
+    [2m[at Le (/home/z/my-project/node_modules/tailwindcss/dist/lib.js:18:172)][0m
+    [2m[at ki (/home/z/my-project/node_modules/tailwindcss/dist/lib.js:35:780)][0m
+    [2m[at async bi (/home/z/my-project/node_modules/tailwindcss/dist/lib.js:35:1123)][0m
+    [2m[at async _r (/home/z/my-project/node_modules/@tailwindcss/node/dist/index.js:10:3384)][0m
+    [2m[at async p (/home/z/my-project/node_modules/@tailwindcss/postcss/dist/index.js:10:4019)][0m
+    [2m[at async Object.Once (/home/z/my-project/node_modules/@tailwindcss/postcss/dist/index.js:10:4290)][0m
+○ Compiling / ...
+ GET / 200 in 4.3s (next.js: 3.9s, application-code: 349ms)
+ GET / 200 in 583ms (next.js: 24ms, application-code: 559ms)
+⚠ Blocked cross-origin request to Next.js dev resource /__nextjs_original-stack-frames from "preview-chat-c7a53b8c-f258-4275-b5c7-3a487c49070f.space-z.ai".
+Cross-origin access to Next.js dev resources is blocked by default for safety.
+
+To allow this host in development, add it to "allowedDevOrigins" in next.config.js and restart the dev server:
+
+// next.config.js
+module.exports = {
+  allowedDevOrigins: ['preview-chat-c7a53b8c-f258-4275-b5c7-3a487c49070f.space-z.ai'],
+}
+
+Read more: https://nextjs.org/docs/app/api-reference/config/next-config-js/allowedDevOrigins
+[browser] Encountered two children with the same key, `#`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version. 
+[browser] Image with src "https://picsum.photos/seed/bd5/800/600" has "fill" and parent element with invalid "position". Provided "static" should be one of absolute,fixed,relative.
+[browser] Image with src "https://picsum.photos/seed/bd11/800/600" has "fill" and parent element with invalid "position". Provided "static" should be one of absolute,fixed,relative.
+[browser] Image with src "https://picsum.photos/seed/bd9/800/600" has "fill" and parent element with invalid "position". Provided "static" should be one of absolute,fixed,relative.
+[browser] Image with src "https://picsum.photos/seed/bd8/800/600" has "fill" and parent element with invalid "position". Provided "static" should be one of absolute,fixed,relative.
+[browser] Image with src "https://picsum.photos/seed/bd7/800/600" has "fill" and parent element with invalid "position". Provided "static" should be one of absolute,fixed,relative.
+[browser] Image with src "https://picsum.photos/seed/bd10/800/600" has "fill" and parent element with invalid "position". Provided "static" should be one of absolute,fixed,relative.
+[browser] Image with src "https://picsum.photos/seed/bd6/800/600" has "fill" and parent element with invalid "position". Provided "static" should be one of absolute,fixed,relative.
+[browser] Image with src "https://picsum.photos/seed/bd1/800/600" has "fill" and parent element with invalid "position". Provided "static" should be one of absolute,fixed,relative.
+[browser] Image with src "https://picsum.photos/seed/bd12/800/600" has "fill" and parent element with invalid "position". Provided "static" should be one of absolute,fixed,relative.
+[browser] Image with src "https://picsum.photos/seed/bd2/800/600" has "fill" and parent element with invalid "position". Provided "static" should be one of absolute,fixed,relative.
+[browser] Image with src "https://picsum.photos/seed/bd3/800/600" has "fill" and parent element with invalid "position". Provided "static" should be one of absolute,fixed,relative.
+[browser] Image with src "https://picsum.photos/seed/bd4/800/600" has "fill" and parent element with invalid "position". Provided "static" should be one of absolute,fixed,relative.
+[browser] Image with src "https://picsum.photos/seed/bd13/800/600" has "fill" and parent element with invalid "position". Provided "static" should be one of absolute,fixed,relative.
+ GET / 200 in 138ms (next.js: 4ms, application-code: 134ms)

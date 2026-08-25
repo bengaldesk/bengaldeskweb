@@ -1,0 +1,6 @@
+export const SITE_NAME = 'The Bengal Desk'
+export const SITE_URL = 'https://bengaldesk.com'
+export const LOGO_URL = '/logo.png'
+export const SITE_EMAIL = 'info@bengaldesk.com'
+export const SITE_PHONE = '+৮৮ ০২ ৯৮৮৭৭৬৬'
+export const SITE_ADDRESS = '১২৩ মিডিয়া কমপ্লেক্স, কারওয়ান বাজার, ঢাকা-১২১৫'
