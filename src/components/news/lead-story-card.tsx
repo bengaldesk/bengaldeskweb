@@ -4,6 +4,7 @@ import { useEffect, useRef, useState } from 'react'
 import Link from 'next/link'
 import { Clock, ChevronRight } from 'lucide-react'
 import { type NewsItem, categoryColor } from '@/lib/posts'
+import { OPINIONS } from '@/lib/news-data'
 import { relativeTimeBn } from '@/lib/bn'
 import { NewsImage } from './news-image'
 import { cn } from '@/lib/utils'
@@ -85,7 +86,7 @@ function SidebarItem({ item, isFirst, large }: { item: NewsItem; isFirst: boolea
 
 export function LeadStoryCard({ item, subItems, showDesktopSidebars, leftItems }: LeadStoryCardProps) {
   const mobileSubItems = subItems.slice(0, 3)
-  const rightSidebarItems = showDesktopSidebars ? subItems.slice(0, 6) : []
+  const opinions = showDesktopSidebars ? OPINIONS.slice(0, 4) : []
 
   // Mobile scroll auto-hide (collapse hero on scroll down)
   const [heroCollapsed, setHeroCollapsed] = useState(false)
@@ -146,13 +147,38 @@ export function LeadStoryCard({ item, subItems, showDesktopSidebars, leftItems }
                 {mobileSubItems.map((sub, i) => <SubItemRow key={sub.id} item={sub} isFirst={i === 0} />)}
               </div>
           </div>
+          {/* Right column — মতামত (PA homepage: opinion author cards) */}
           <aside className='lg:col-span-3'>
-            <SidebarHeading>সর্বশেষ</SidebarHeading>
-            <div className='mt-4 flex flex-col'>
-              {rightSidebarItems.map((ri, i) => <SidebarItem key={ri.id} item={ri} isFirst={i === 0} />)}
+            <SidebarHeading>মতামত</SidebarHeading>
+            <div className='mt-1 flex flex-col'>
+              {opinions.map((op, i) => (
+                <Link
+                  key={op.id}
+                  href='/category/opinion'
+                  className={cn('group flex gap-3 py-3.5', i > 0 && 'border-t border-border/40', i === 0 && 'pt-3.5')}
+                >
+                  <div className='relative h-11 w-11 shrink-0 overflow-hidden rounded-full bg-muted'>
+                    <NewsImage src={op.avatar} alt={op.author} sizes='44px' />
+                  </div>
+                  <div className='min-w-0 flex-1'>
+                    <span className='block text-[12px] font-bold leading-tight text-foreground'>
+                      {op.author}
+                    </span>
+                    <span className='mt-0.5 block truncate text-[10px] text-muted-foreground'>
+                      {op.role}
+                    </span>
+                    <h3 className='mt-1 line-clamp-2 text-[13px] font-semibold leading-snug text-foreground transition-colors group-hover:text-brand'>
+                      {op.title}
+                    </h3>
+                  </div>
+                </Link>
+              ))}
             </div>
-            <Link href='/category/national' className='mt-4 flex items-center justify-center gap-1 rounded-lg border border-brand/30 py-2 text-xs font-bold uppercase tracking-wider text-brand transition-colors hover:bg-brand hover:text-brand-foreground'>
-              আরও খবর
+            <Link
+              href='/category/opinion'
+              className='mt-3 flex items-center justify-center gap-1 border border-brand/30 py-2 text-[11px] font-bold uppercase tracking-wider text-brand transition-colors hover:bg-brand hover:text-white'
+            >
+              সব কলাম
               <ChevronRight className='h-3.5 w-3.5' />
             </Link>
           </aside>
